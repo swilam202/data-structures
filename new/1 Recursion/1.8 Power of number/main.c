@@ -1,6 +1,6 @@
 //
-//  main.cpp
-//  power
+//  main.c
+//  Power
 //
 //  Created by Swilam on 10/09/2026.
 //

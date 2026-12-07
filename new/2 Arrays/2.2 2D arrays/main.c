@@ -1,5 +1,5 @@
 //
-//  main.cpp
+//  main.c
 //  2D arrays
 //
 //  Created by Swilam on 17/10/2026.

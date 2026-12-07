@@ -1,6 +1,6 @@
 //
-//  main.cpp
-//  tree_recursion
+//  main.c
+//  Tree recursion
 //
 //  Created by Swilam on 10/09/2026.
 //

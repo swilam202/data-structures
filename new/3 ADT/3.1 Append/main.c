@@ -1,5 +1,5 @@
 //
-//  main.cpp
+//  main.c
 //  Append
 //
 //  Created by Swilam on 31/10/2026.

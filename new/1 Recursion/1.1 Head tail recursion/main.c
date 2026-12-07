@@ -1,6 +1,6 @@
 //
 //  main.c
-//  1_head_tail_recursion
+//  Head tail recursion
 //
 //  Created by Swilam on 03/09/2026.
 //

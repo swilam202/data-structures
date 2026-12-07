@@ -1,6 +1,6 @@
 //
-//  main.cpp
-//  dynamic arrays
+//  main.c
+//  Dynamic arrays
 //
 //  Created by Swilam on 17/10/2026.
 //

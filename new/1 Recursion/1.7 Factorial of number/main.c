@@ -1,6 +1,6 @@
 //
-//  main.cpp
-//  factorial
+//  main.c
+//  Factorial
 //
 //  Created by Swilam on 10/09/2026.
 //

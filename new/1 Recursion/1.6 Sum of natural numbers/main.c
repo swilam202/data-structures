@@ -1,6 +1,6 @@
 //
-//  main.cpp
-//  sum_natural_numbers
+//  main.c
+//  Sum of natural numbers
 //
 //  Created by Swilam on 10/09/2026.
 //

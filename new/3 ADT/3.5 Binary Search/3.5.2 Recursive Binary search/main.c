@@ -1,5 +1,5 @@
 //
-//  main.cpp
+//  main.c
 //  Recursive Binary search
 //
 //  Created by Swilam on 11/11/2026.

@@ -1,5 +1,5 @@
 //
-//  main.cpp
+//  main.c
 //  Reverse Array
 //
 //  Created by Swilam on 17/11/2026.

@@ -1,6 +1,6 @@
 //
-//  main.cpp
-//  static_vs_global_variables
+//  main.c
+//  Static vs global variables
 //
 //  Created by Swilam on 03/09/2026.
 //

@@ -1,5 +1,5 @@
 //
-//  main.cpp
+//  main.c
 //  Fibonacci
 //
 //  Created by Swilam on 15/09/2026.

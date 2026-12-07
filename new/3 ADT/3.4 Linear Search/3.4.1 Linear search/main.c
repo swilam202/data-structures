@@ -1,5 +1,5 @@
 //
-//  main.cpp
+//  main.c
 //  Linear search
 //
 //  Created by Swilam on 1/11/2026.

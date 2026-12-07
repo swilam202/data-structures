@@ -1,6 +1,6 @@
 
 //
-//  main.cpp
+//  main.c
 //  Shift Array
 //
 //  Created by Swilam on 17/11/2026.

@@ -1,6 +1,6 @@
 //
-//  main.cpp
-//  indirect_recursion
+//  main.c
+//  Indirect recursion
 //
 //  Created by Swilam on 10/09/2026.
 //

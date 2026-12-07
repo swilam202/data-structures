@@ -1,5 +1,5 @@
 //
-//  main.cpp
+//  main.c
 //  Merge Array
 //
 //  Created by Swilam on 21/11/2026.

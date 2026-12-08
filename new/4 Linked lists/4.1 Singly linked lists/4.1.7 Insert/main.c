@@ -131,5 +131,15 @@ int main(int argc, const char *argv[]) {
   insert(first, 3, 9);
   display(first);
 
+  //! if you uncomment this code and comment the above
+  // it will work it will generate a new linked list with
+  // the added value but it has to be added at index 0 in the first time
+
+  //    display(first);
+  //     printf("\n");
+  //     insert(first, 0, 9);
+  //     display(first);
+  //     insert(first, 1, 8);
+  //     display(first);
   return 0;
 }

@@ -40,12 +40,12 @@ void create(int *A, int size) {
 // display the doubly linked list
 void display(struct Node *p) {
 
-  do {
+  while (p != NULL) {
 
     printf("%d ", p->value);
 
     p = p->next;
-  } while (p != NULL);
+  }
 }
 
 // count nodes

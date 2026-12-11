@@ -100,7 +100,7 @@ void insert(struct Node *p, int index, int value) {
     t->next = p->next;
 
     // make the next's previous points to the new node
-    p->next->previous = t;
+    if(p->next != NULL) p->next->previous = t;
 
     // make the current next points to the new node
     p->next = t;

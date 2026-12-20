@@ -7,6 +7,7 @@
 
 #include <stdio.h>
 #include <stdlib.h>
+#include <stdbool.h>
 
 // The idea of stack is based on the last in first out LIFO
 // This means that the last item that was added to the stack is the first item

@@ -24,7 +24,6 @@ struct Stack {
 
 bool isEmpty(struct Stack st) { return st.top == -1; }
 
-bool isFull(struct Stack st) { return st.top == (st.count - 1); }
 
 void push(struct Stack *st, int val) {
 

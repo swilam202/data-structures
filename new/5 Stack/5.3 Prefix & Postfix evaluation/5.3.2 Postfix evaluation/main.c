@@ -49,7 +49,7 @@ int pop(struct Stack *st) {
   }
 }
 
-// function to check if the character is an operator (numbers)
+// function to check if the character is an operand (numbers)
 bool isOperand(char c) {
   if (c == '+' || c == '-' || c == '*' || c == '/') {
     return false;

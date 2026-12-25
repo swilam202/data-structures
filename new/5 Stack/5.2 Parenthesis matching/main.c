@@ -97,7 +97,7 @@ bool isBalanced(struct Stack *st, char *s) {
 
   // if the stack is not empty after the loop
   // it means the string is not balanced
-  if (isFull(*st)) {
+  if (!isEmpty(*st)) {
     return false;
   }
 
